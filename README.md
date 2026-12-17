@@ -10,7 +10,7 @@ Koordination Platform unabhängig
 - Weintrauben 
 - Veganer Aufstrich 
 - Fisch
-- Blätterteig Schnecken 
+- Blätterteigschnecken | Blätterteigschnecken vegan
 ### Nachtisch 
 - Joghurt Mascarpone mit roter Grütze 
 
