@@ -20,3 +20,6 @@ Koordination Platform unabhängig
 ### Nachtisch 
 - Joghurt Mascarpone mit roter Grütze 
 - Spekulatius Tiramisu
+- Kuchen
+
+
