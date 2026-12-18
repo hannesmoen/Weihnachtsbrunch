@@ -1,16 +1,22 @@
 # Weihnachtsbrunch
 Koordination Platform unabhängig 
-
+# Personenzahl
+ 18
 ## Was wird mitgebracht 
 - Brot | Brötchen 
 - Käse | Käse vegan
 - Schinken 
 - Salami | Salami vegan
-- Butter 
+- Butter
+- vegane Magerine
 - Weintrauben 
 - Veganer Aufstrich 
-- Fisch
+- Räucherfisch
 - Blätterteigschnecken | Blätterteigschnecken vegan
+- Suppe
+- veganer Dip
+- Krabensalat
+
 ### Nachtisch 
 - Joghurt Mascarpone mit roter Grütze 
 - Spekulatius Tiramisu
