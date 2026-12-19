@@ -16,6 +16,7 @@ Koordination Platform unabhängig
 - Suppe
 - veganer Dip
 - Krabensalat
+- Blugursalat
 
 ### Nachtisch 
 - Joghurt Mascarpone mit roter Grütze 
