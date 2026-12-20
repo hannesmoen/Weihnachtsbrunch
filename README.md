@@ -15,8 +15,8 @@ Koordination Platform unabhängig
 - Blätterteigschnecken | Blätterteigschnecken vegan
 - Suppe
 - veganer Dip
-- Krabensalat
-- Blugursalat
+- Krabbensalat
+- Bulgursalat
 
 ### Nachtisch 
 - Joghurt Mascarpone mit roter Grütze 
