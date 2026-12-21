@@ -16,11 +16,14 @@ Koordination Platform unabhängig
 - Suppe
 - veganer Dip
 - Krabbensalat
-- Bulgursalat
+- zwei Bulgursalate
 
 ### Nachtisch 
 - Joghurt Mascarpone mit roter Grütze 
 - Spekulatius Tiramisu
 - Kuchen
+- Kekse
+- Manderinen
+
 
 
